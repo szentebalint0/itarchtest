@@ -1,2 +1,4 @@
+
 hello world
-ez a dev ág
+ez a test ag
+>>>>>>> test
